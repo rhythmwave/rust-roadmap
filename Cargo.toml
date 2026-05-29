@@ -1,0 +1,32 @@
+[package]
+name = "rust_learning"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "main"
+path = "src/main.rs"
+
+[[bin]]
+name = "ownership"
+path = "src/01_ownership.rs"
+
+[[bin]]
+name = "structs"
+path = "src/02_structs.rs"
+
+[[bin]]
+name = "errors"
+path = "src/03_errors.rs"
+
+[[bin]]
+name = "collections"
+path = "src/04_collections.rs"
+
+[[bin]]
+name = "traits"
+path = "src/05_traits.rs"
+
+[[bin]]
+name = "cli_tool"
+path = "src/06_cli_tool.rs"
